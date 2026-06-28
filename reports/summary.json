@@ -1,0 +1,29 @@
+{
+  "category": "Marketing agencies",
+  "city": "Chicago",
+  "country": "United States",
+  "total_collected_raw": 122,
+  "unique_businesses_after_merge": 104,
+  "valid_records": 103,
+  "rejected_records": 1,
+  "duplicate_records_merged": 15,
+  "pct_with_website": 98.1,
+  "pct_with_phone": 95.2,
+  "pct_with_email": 2.9,
+  "pct_confirmed_multi_source": 0.0,
+  "average_quality_score": 68.8,
+  "contact_method_distribution": {
+    "Multiple methods": 98,
+    "Website contact form": 4,
+    "Phone": 1,
+    "No reliable contact method": 1
+  },
+  "records_per_source_raw": {
+    "OpenStreetMap (Overpass API)": 13,
+    "Expertise.com": 109
+  },
+  "main_data_quality_problems": [
+    "Email coverage low (most directory listings omit email).",
+    "15 duplicate records merged across sources."
+  ]
+}

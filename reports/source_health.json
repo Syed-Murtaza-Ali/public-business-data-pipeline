@@ -1,0 +1,26 @@
+[
+  {
+    "source": "OpenStreetMap (Overpass API)",
+    "record_count": 13,
+    "field_coverage": {
+      "business_name": 1.0,
+      "phone": 0.692,
+      "website": 0.923,
+      "email": 0.231
+    },
+    "reliability_score": 47.9,
+    "health_flag": "DEGRADED"
+  },
+  {
+    "source": "Expertise.com",
+    "record_count": 109,
+    "field_coverage": {
+      "business_name": 1.0,
+      "phone": 0.945,
+      "website": 0.991,
+      "email": 0.0
+    },
+    "reliability_score": 84.0,
+    "health_flag": "OK"
+  }
+]

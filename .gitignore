@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Data/ and reports/ ARE committed as sample output per the submission brief.

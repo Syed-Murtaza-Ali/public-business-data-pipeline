@@ -1,0 +1,13 @@
+{
+  "category": "Marketing agencies",
+  "city": "Chicago",
+  "city_slug": "chicago-il",
+  "country": "United States",
+  "country_code": "US",
+  "_comment": "Drives both collectors. Change category/city/country_code to retarget the pipeline. OSM bbox is the Chicago area.",
+  "osm_bbox": "41.644,-87.940,42.023,-87.524",
+  "request_delay_seconds": 1.5,
+  "user_agent": "chicago-marketing-dataset/1.0 (contact: syedmurtazaali1210@gmail.com)",
+  "min_records_expected": 100,
+  "source_health_min_phone_coverage": 0.05
+}
